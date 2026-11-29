@@ -5,6 +5,16 @@
 In this lab, we'll continue working on the blog site from the last lab and set
 up a basic login feature.
 
+## Login Feature
+
+The API supports logging in with a username, logging out, and checking the
+current session. A successful login stores the user's ID in the session cookie,
+so the user remains logged in when the page is refreshed.
+
+- `POST /login` accepts `{"username": "..."}` and returns the matching user.
+- `DELETE /logout` clears the login and returns `204 No Content`.
+- `GET /check_session` returns the logged-in user, or `401` if no user is logged in.
+
 ## Tools & Resources
 
 - [GitHub Repo](https://github.com/learn-co-curriculum/flask-authenticating-users-lab)
